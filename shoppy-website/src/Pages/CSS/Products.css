@@ -1,0 +1,482 @@
+.product-page {
+  min-height: 60vh;
+  padding: 10px 32px 56px;
+  background: #fff;
+  color: #1d1b48;
+}
+
+.bookshop-heading {
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.bookshop-heading p {
+  margin: 0 0 8px;
+  color: #5d43d6;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.bookshop-heading h1 {
+  margin: 0;
+  color: #23205e;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 3.2vw, 50px);
+  line-height: 1.05;
+}
+
+.product-message {
+  text-align: center;
+  color: #b7b2bf;
+}
+
+.category-overview {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 32px;
+}
+
+.category-count-card {
+  display: flex;
+  min-height: 94px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  padding: 14px 18px;
+  border: 1px solid #ececf1;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(32, 28, 75, 0.09);
+  color: #24205e;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.category-count-card strong {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  line-height: 1.15;
+}
+
+.category-count-card span {
+  color: #7771a0;
+  font-size: 13px;
+}
+
+.category-count-card:hover,
+.category-count-card.active {
+  border-color: #d7cfe9;
+  box-shadow: 0 5px 14px rgba(69, 50, 133, 0.12);
+  transform: translateY(-2px);
+}
+
+.book-toolbar {
+  display: grid;
+  grid-template-columns: minmax(620px, 1fr) 210px 210px;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 32px;
+}
+
+.category-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.category-chips button,
+.book-search input,
+.book-sort select {
+  min-height: 42px;
+  padding: 8px 16px;
+  border: 1px solid #e4e4ea;
+  border-radius: 7px;
+  background: #fff;
+  color: #302c62;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.category-chips button {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.category-chips button:hover,
+.category-chips button.active {
+  border-color: #e3b84f;
+  background: #f8cb75;
+  color: #25204d;
+}
+
+.book-search,
+.book-sort {
+  width: 100%;
+}
+
+.book-search input,
+.book-sort select {
+  width: 100%;
+  color: #77738d;
+}
+
+.books-section-title {
+  margin: 18px 0 18px;
+  color: #5943c4;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 34px;
+  text-align: center;
+}
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.product-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 10px;
+  border: 1px solid #ececf2;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(40, 35, 73, 0.09);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  border-color: #dcd5ef;
+}
+
+.book-cover {
+  overflow: hidden;
+  aspect-ratio: 0.72;
+  border-radius: 5px;
+  background: #edf0f5;
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-cover-placeholder {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 12px;
+  border-left: 6px solid rgba(0, 0, 0, 0.18);
+  background: #175c4c;
+  color: #f8f2e9;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.product-card:nth-child(4n + 2) .book-cover-placeholder {
+  background: #172033;
+  color: #e4b85c;
+}
+
+.product-card:nth-child(4n + 3) .book-cover-placeholder {
+  background: #eba91e;
+  color: #20180d;
+}
+
+.product-card:nth-child(4n + 4) .book-cover-placeholder {
+  background: #8d3023;
+  color: #f8f2e9;
+}
+
+.book-cover-placeholder strong {
+  font-size: clamp(15px, 2vw, 19px);
+  overflow-wrap: anywhere;
+}
+
+.book-cover-placeholder span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+}
+
+.product-card h3 {
+  margin: 9px 0 5px;
+  color: #24205e;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+}
+
+.product-card p {
+  display: -webkit-box;
+  min-height: 30px;
+  overflow: hidden;
+  margin: 0 0 8px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: #77738d;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.book-card-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  margin: auto 0 9px;
+}
+
+.book-card-meta strong {
+  color: #5943c4;
+  font-size: 16px;
+}
+
+.book-card-meta span {
+  overflow: hidden;
+  color: #77738d;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.product-card button {
+  min-height: 34px;
+  margin-top: 6px;
+  border: 1px solid #7560bf;
+  border-radius: 4px;
+  color: #5943c4;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.add-to-cart-button {
+  background: transparent;
+}
+
+.buy-now-button {
+  background: #5943c4;
+  color: #fff !important;
+  border-color: #5943c4;
+}
+
+.product-card button:hover {
+  filter: brightness(1.12);
+}
+
+.cart-notice {
+  position: fixed;
+  top: 96px;
+  right: 24px;
+  z-index: 1100;
+  max-width: calc(100vw - 48px);
+  margin: 0;
+  padding: 12px 18px;
+  border: 1px solid #ded6ef;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(45, 35, 91, 0.16);
+  color: #5943c4;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+}
+
+@media (max-width: 1280px) {
+  .category-overview {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .book-toolbar {
+    grid-template-columns: minmax(0, 1fr) 200px 160px;
+  }
+
+  .product-container {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .product-page {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .category-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .book-toolbar {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .category-chips {
+    grid-column: 1 / -1;
+  }
+
+  .product-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .product-page {
+    padding: 16px 12px 40px;
+  }
+
+  .cart-notice {
+    top: 82px;
+    right: 12px;
+    left: 12px;
+    max-width: none;
+  }
+
+  .bookshop-heading h1 {
+    font-size: 34px;
+  }
+
+  .category-overview,
+  .product-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .book-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .category-chips {
+    grid-column: auto;
+  }
+
+  .category-count-card {
+    min-height: 84px;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.order-modal form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.order-modal form button:hover {
+  background: #1d4ed8;
+}
+
+/* Order Modal */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.65);
+}
+
+.order-modal {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 28px;
+  background: #fff;
+  border-radius: 14px;
+}
+
+.order-modal h2 {
+  margin: 0 0 12px;
+  color: #172554;
+}
+
+.order-modal h3 {
+  margin: 8px 0;
+  color: #172554;
+}
+
+.order-modal p {
+  margin: 0 0 16px;
+  color: #64748b;
+}
+
+.order-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-modal input,
+.order-modal textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.order-modal textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.order-modal input:focus,
+.order-modal textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
+
+.order-modal label {
+  font-weight: 600;
+  color: #172554;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  border: none;
+  background: none;
+  font-size: 28px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #dc2626;
+}

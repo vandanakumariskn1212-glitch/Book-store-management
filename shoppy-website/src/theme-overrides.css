@@ -1,0 +1,490 @@
+:root {
+  color-scheme: light;
+  --brand-ink: #242044;
+  --brand-muted: #686477;
+  --brand-purple: #6045a5;
+  --brand-purple-dark: #4c348c;
+  --brand-gold: #e4b85c;
+  --brand-gold-dark: #9a6d1e;
+  --surface: #fff;
+  --page: #f8f7fb;
+  --border: #ece9f2;
+}
+
+body {
+  background: var(--page);
+  color: var(--brand-ink);
+}
+
+.header {
+  border-color: var(--border);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 18px rgba(32, 22, 79, 0.045);
+}
+
+.logo,
+.logo-name,
+.footer-logo,
+.footer h3 {
+  color: var(--brand-ink);
+}
+
+.logo-name small,
+.footer-bottom p {
+  color: #897b9f;
+}
+
+.nav-links a,
+.nav-actions a {
+  color: #53576a;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.nav-actions a:hover,
+.nav-actions a.active {
+  border-color: #ded4f0;
+  background: #f2eef9;
+  color: #563c99;
+}
+
+.nav-actions a,
+.nav-account .login-btn,
+.nav-account .profile-btn,
+.menu-toggle,
+.nav-menu {
+  border-color: #eeebf3;
+  background: var(--surface);
+  color: #555368;
+}
+
+.nav-account .login-btn:hover,
+.nav-account .profile-btn:hover {
+  background: #f8f5fc;
+}
+
+.nav-account .profile-btn,
+.nav-count {
+  color: #563c99;
+}
+
+.nav-count {
+  background: #eee8f8;
+}
+
+.menu-toggle span {
+  background: #3c315b;
+}
+
+.store-home,
+.store-page,
+.profile-container,
+.login-container,
+.signup-container,
+.contact-page,
+.product-page {
+  background-color: var(--page);
+  color: var(--brand-ink);
+}
+
+.product-page {
+  background: #fff;
+}
+
+.store-home {
+  background:
+    radial-gradient(circle at 8% 18%, rgba(86, 67, 117, 0.08), transparent 25%),
+    var(--page);
+}
+
+.slide-purple {
+  background: linear-gradient(115deg, #25194f 0%, #49347b 58%, #876abe 100%);
+}
+
+.slide-orange {
+  background: linear-gradient(115deg, #38234e 0%, #6045a5 58%, #b98229 100%);
+}
+
+.slide-blue {
+  background: linear-gradient(115deg, #242044 0%, #483976 58%, #806b9f 100%);
+}
+
+.home-kicker,
+.text-link,
+.bookshop-heading p,
+.books-section-title,
+.cart-notice,
+.book-card-meta strong {
+  color: var(--brand-purple);
+}
+
+.home-intro h2,
+.home-bottom-cta h2,
+.section-heading h2,
+.store-page-heading h1,
+.store-panel h1,
+.store-panel h2,
+.empty-state h2,
+.cart-item-info h2,
+.cart-summary h2,
+.wishlist-info h2,
+.order-card-top h2,
+.profile-heading h1,
+.profile-user-info h2,
+.profile-details-heading h3,
+.bookshop-heading h1 {
+  color: var(--brand-ink);
+}
+
+.home-intro > p:last-child,
+.home-benefit-card p,
+.featured-book-info > p,
+.store-page-heading p:last-child,
+.store-panel > p,
+.empty-state p,
+.cart-summary > p,
+.store-form label,
+.form-message,
+.product-message,
+.profile-heading p,
+.profile-user-info p,
+.profile-field label,
+.profile-loading,
+.profile-error {
+  color: var(--brand-muted);
+}
+
+.featured-book,
+.home-benefit-card,
+.cart-items,
+.cart-summary,
+.cart-item,
+.order-card,
+.wishlist-card,
+.store-panel,
+.profile-card,
+.login-card,
+.signup-card,
+.contact-details,
+.contact-form-card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--brand-ink);
+  box-shadow: 0 8px 24px rgba(32, 22, 79, 0.06);
+}
+
+.featured-book-info h3,
+.home-benefit-card h3,
+.cart-item-info h2,
+.cart-item-end,
+.cart-summary > div strong,
+.cart-summary .summary-total,
+.wishlist-info h2,
+.order-card-top h2,
+.order-card-details strong {
+  color: var(--brand-ink);
+}
+
+.featured-book-info > p,
+.store-notice,
+.books-loading,
+.order-label,
+.order-card-details span,
+.cart-summary > div,
+.cart-summary > p,
+.wishlist-info > p {
+  color: var(--brand-muted);
+}
+
+.featured-book-cover,
+.cart-item-cover,
+.wishlist-cover,
+.book-cover {
+  background: linear-gradient(140deg, #eee9fb, #f8efe2);
+}
+
+.save-book {
+  background: #f8f5fc;
+  color: #8c789f;
+}
+
+.books-empty,
+.books-loading {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--brand-muted);
+}
+
+.benefit-number,
+.empty-icon,
+.quantity-control button,
+.contact-detail-icon {
+  background: #f1ecfa;
+  color: var(--brand-purple);
+}
+
+.home-bottom-cta {
+  border-color: #e7d8b2;
+  background: linear-gradient(100deg, #f5f1fb, #fbf7ed);
+}
+
+.cart-item + .cart-item,
+.order-card-top,
+.cart-summary .summary-total {
+  border-color: var(--border);
+}
+
+.quantity-control {
+  border-color: #ded9e8;
+  color: var(--brand-ink);
+}
+
+.cart-item-info > p,
+.book-buy-row > strong {
+  color: var(--brand-purple);
+}
+
+.store-button,
+.contact-submit,
+.login-submit,
+.signup-submit,
+.profile-actions button,
+.product-card .buy-now-button,
+.order-modal form button {
+  background: var(--brand-purple);
+  color: #fff;
+}
+
+.store-button:hover,
+.contact-submit:hover,
+.login-submit:hover,
+.signup-submit:hover,
+.profile-actions button:hover,
+.product-card .buy-now-button:hover,
+.order-modal form button:hover {
+  background: var(--brand-purple-dark);
+}
+
+.home-slide .store-button,
+.home-bottom-cta .store-button,
+.book-buy-row button,
+.product-card .buy-now-button {
+  background: var(--brand-gold);
+  color: #17151a;
+}
+
+.home-slide .store-button:hover,
+.home-bottom-cta .store-button:hover,
+.book-buy-row button:hover,
+.product-card .buy-now-button:hover {
+  background: #f0c767;
+}
+
+.product-card {
+  border-color: var(--border);
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgba(32, 22, 79, 0.06);
+}
+
+.product-card h3 {
+  color: var(--brand-ink);
+}
+
+.product-card p,
+.book-card-meta span {
+  color: var(--brand-muted);
+}
+
+.category-count-card,
+.category-count-card:nth-child(4n + 2),
+.category-count-card:nth-child(4n + 3),
+.category-count-card:nth-child(4n + 4) {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--brand-ink);
+}
+
+.category-count-card span {
+  color: var(--brand-muted);
+}
+
+.category-count-card:hover,
+.category-count-card.active,
+.category-chips button:hover,
+.category-chips button.active {
+  border-color: var(--brand-gold);
+}
+
+.category-chips button,
+.book-search input,
+.book-sort select,
+.store-form input,
+.store-form textarea,
+.login-form-group input,
+.signup-container .form-group input,
+.contact-form input,
+.contact-form textarea,
+.order-modal input,
+.order-modal textarea {
+  border-color: #e4e1eb;
+  background: var(--surface);
+  color: var(--brand-ink);
+}
+
+.category-chips button,
+.book-search input,
+.book-sort select {
+  color: var(--brand-ink);
+}
+
+.category-chips button:hover,
+.category-chips button.active {
+  background: var(--brand-gold);
+  color: #17151a;
+}
+
+.product-card button {
+  border-color: #d7bd81;
+  color: var(--brand-gold-dark);
+}
+
+.product-card .add-to-cart-button {
+  background: #fff;
+}
+
+.order-modal {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--brand-ink);
+}
+
+.order-modal h2,
+.order-modal h3,
+.order-modal label,
+.profile-field p {
+  color: var(--brand-ink);
+}
+
+.order-modal p,
+.close-btn {
+  color: var(--brand-muted);
+}
+
+.login-heading h1,
+.signup-heading h1,
+.login-options a,
+.login-footer a,
+.signup-footer a {
+  color: var(--brand-purple);
+}
+
+.login-heading h2,
+.signup-heading h2,
+.login-heading p,
+.signup-heading p,
+.login-form-group label,
+.signup-container .form-group label,
+.login-footer,
+.signup-footer {
+  color: var(--brand-ink);
+}
+
+.profile-image {
+  background: linear-gradient(145deg, #e4b85c, #b98229);
+}
+
+.profile-role {
+  background: #f1ecfa;
+  color: var(--brand-purple);
+}
+
+.profile-field {
+  border-color: var(--border);
+  background: #fcfbfd;
+}
+
+.profile-divider {
+  background: var(--border);
+}
+
+.contact-details h2,
+.contact-detail strong,
+.contact-form-heading h2 {
+  color: var(--brand-ink);
+}
+
+.contact-intro,
+.contact-detail small,
+.contact-note p,
+.contact-form-heading p {
+  color: var(--brand-muted);
+}
+
+.contact-note {
+  background: #f7f4fb;
+}
+
+.contact-note span,
+.contact-form label {
+  color: #493477;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.store-form input:focus,
+.store-form textarea:focus,
+.login-form-group input:focus,
+.signup-container .form-group input:focus {
+  border-color: #8e76c4;
+  box-shadow: 0 0 0 3px rgba(101, 70, 181, 0.1);
+}
+
+.footer {
+  border-top-color: var(--border);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--brand-ink);
+}
+
+.footer-about p,
+.footer-links a,
+.footer-contact p {
+  color: var(--brand-muted);
+}
+
+.footer-links a:hover,
+.footer-contact span {
+  color: var(--brand-gold-dark);
+}
+
+.footer-logo span {
+  background: linear-gradient(145deg, #e4b85c, #b98229);
+  color: #17151a;
+}
+
+.social-links a {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--brand-purple);
+}
+
+.social-links a:hover {
+  border-color: var(--brand-gold);
+  background: #fbf7ed;
+}
+
+.footer-bottom {
+  border-top-color: var(--border);
+}
+
+.contact-banner {
+  background: linear-gradient(110deg, #25194f, #6046a5 70%, #876abe);
+}
+
+.contact-submit:focus-visible,
+.store-button:focus-visible,
+.login-submit:focus-visible,
+.signup-submit:focus-visible,
+.profile-actions button:focus-visible {
+  outline: 3px solid #bea9e5;
+  outline-offset: 3px;
+}

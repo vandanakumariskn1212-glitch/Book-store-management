@@ -1,0 +1,392 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: #111116;
+  color: #e8e4ed;
+}
+
+.store-home,
+.store-page,
+.profile-container,
+.login-container,
+.signup-container,
+.contact-page {
+  background: #111116;
+  color: #e8e4ed;
+}
+
+.store-home {
+  background:
+    radial-gradient(circle at 8% 18%, rgba(86, 67, 117, 0.18), transparent 25%),
+    #111116;
+}
+
+.header {
+  border-color: #2b2a32;
+  background: rgba(20, 20, 26, 0.97);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+.logo,
+.logo-name {
+  color: #f3eee6;
+}
+
+.logo-name small,
+.nav-links a,
+.nav-actions a {
+  color: #c1bbc8;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.nav-actions a:hover,
+.nav-actions a.active {
+  border-color: #514638;
+  background: #24232a;
+  color: #e4b85c;
+}
+
+.nav-actions a,
+.nav-account .login-btn,
+.nav-account .profile-btn,
+.menu-toggle,
+.nav-menu {
+  border-color: #35343d;
+  background: #1b1b22;
+  color: #eee9e2;
+}
+
+.nav-account .login-btn:hover,
+.nav-account .profile-btn:hover {
+  background: #28262e;
+}
+
+.nav-account .profile-btn {
+  color: #e4b85c;
+}
+
+.nav-count {
+  background: #3a3020;
+  color: #f0c767;
+}
+
+.menu-toggle span {
+  background: #eee9e2;
+}
+
+.home-kicker,
+.text-link {
+  color: #e4b85c;
+}
+
+.home-slide .store-button,
+.home-bottom-cta .store-button,
+.book-buy-row button {
+  background: #e4b85c;
+  color: #17151a;
+}
+
+.home-slide .store-button:hover,
+.home-bottom-cta .store-button:hover,
+.book-buy-row button:hover {
+  background: #f0c767;
+}
+
+.slider-arrow {
+  border-color: rgba(228, 184, 92, 0.55);
+  background: rgba(17, 17, 22, 0.45);
+}
+
+.slider-arrow:hover {
+  border-color: #e4b85c;
+  background: rgba(17, 17, 22, 0.8);
+}
+
+.home-intro h2,
+.home-bottom-cta h2,
+.section-heading h2,
+.store-page-heading h1,
+.store-panel h1,
+.store-panel h2,
+.empty-state h2,
+.cart-item-info h2,
+.cart-summary h2,
+.wishlist-info h2,
+.order-card-top h2 {
+  color: #f1ece4;
+}
+
+.home-intro > p:last-child,
+.home-benefit-card p,
+.featured-book-info > p,
+.store-page-heading p:last-child,
+.store-panel > p,
+.empty-state p,
+.cart-summary > p,
+.store-form label,
+.form-message {
+  color: #b7b2bf;
+}
+
+.featured-book,
+.home-benefit-card,
+.cart-items,
+.cart-summary,
+.cart-item,
+.order-card,
+.wishlist-card,
+.store-panel,
+.profile-card,
+.login-card,
+.signup-card,
+.contact-details,
+.contact-form-card {
+  border-color: #2b2a32;
+  background: #1b1b22;
+  color: #e8e4ed;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.featured-book-info h3,
+.home-benefit-card h3,
+.cart-item-info h2,
+.cart-item-end,
+.cart-summary > div strong,
+.cart-summary .summary-total,
+.wishlist-info h2,
+.order-card-top h2,
+.order-card-details strong {
+  color: #f1ece4;
+}
+
+.featured-book-info > p,
+.store-notice,
+.books-loading,
+.order-label,
+.order-card-details span,
+.cart-summary > div,
+.cart-summary > p,
+.wishlist-info > p {
+  color: #b7b2bf;
+}
+
+.featured-book-cover,
+.cart-item-cover,
+.wishlist-cover {
+  background: linear-gradient(140deg, #292631, #25221e);
+  color: #e4b85c;
+}
+
+.save-book {
+  background: #25232b;
+  color: #d1c9d8;
+}
+
+.books-empty {
+  border-color: #45414b;
+  background: #1b1b22;
+  color: #c2bacd;
+}
+
+.home-benefit-card {
+  background: #1b1b22;
+}
+
+.benefit-number,
+.empty-icon,
+.quantity-control button {
+  background: #342d22;
+  color: #e4b85c;
+}
+
+.home-bottom-cta {
+  border-color: #514638;
+  background: linear-gradient(100deg, #242129, #28231b);
+}
+
+.cart-item + .cart-item,
+.order-card-top {
+  border-color: #35343d;
+}
+
+.quantity-control {
+  border-color: #45414b;
+  color: #eee9e2;
+}
+
+.cart-item-info > p,
+.book-buy-row > strong {
+  color: #e4b85c;
+}
+
+.cart-summary .summary-total {
+  border-color: #35343d;
+}
+
+.empty-state h2 {
+  color: #f1ece4;
+}
+
+.store-form input,
+.store-form textarea,
+.login-form-group input,
+.signup-container .form-group input,
+.contact-form input,
+.contact-form textarea {
+  border-color: #45414b;
+  background: #14141a;
+  color: #f1ece4;
+}
+
+.login-heading h1,
+.login-heading h2,
+.signup-heading h1,
+.signup-heading h2 {
+  color: #f1ece4;
+}
+
+.login-heading p,
+.signup-heading p,
+.login-form-group label,
+.signup-container .form-group label,
+.login-footer,
+.signup-footer {
+  color: #b7b2bf;
+}
+
+.profile-heading h1,
+.profile-user-info h2,
+.profile-details-heading h3 {
+  color: #f1ece4;
+}
+
+.profile-heading p,
+.profile-user-info p,
+.profile-field label,
+.profile-loading,
+.profile-error {
+  color: #b7b2bf;
+}
+
+.profile-field {
+  border-color: #35343d;
+  background: #14141a;
+}
+
+.profile-field p {
+  color: #eee9e2;
+}
+
+.profile-divider {
+  background: #35343d;
+}
+
+.profile-role {
+  background: #342d22;
+  color: #e4b85c;
+}
+
+.contact-details h2,
+.contact-detail strong,
+.contact-form-heading h2 {
+  color: #f1ece4;
+}
+
+.contact-intro,
+.contact-detail small,
+.contact-note p,
+.contact-form-heading p {
+  color: #b7b2bf;
+}
+
+.contact-note,
+.contact-detail-icon {
+  background: #292631;
+  color: #e4b85c;
+}
+
+.contact-note span,
+.contact-form label {
+  color: #e8e4ed;
+}
+
+.contact-notice.success {
+  background: #193427;
+  color: #9de0b8;
+}
+
+.contact-notice.error {
+  background: #3b2026;
+  color: #ffb6bf;
+}
+
+.order-modal {
+  border: 1px solid #35343d;
+  background: #1b1b22;
+  color: #eee9e2;
+}
+
+.order-modal h2,
+.order-modal h3,
+.order-modal label {
+  color: #f1ece4;
+}
+
+.order-modal p {
+  color: #b7b2bf;
+}
+
+.order-modal input,
+.order-modal textarea {
+  border-color: #45414b;
+  background: #14141a;
+  color: #f1ece4;
+}
+
+.footer {
+  border-top-color: #2b2a32;
+  background: rgba(20, 20, 26, 0.97);
+  color: #eee9e2;
+}
+
+.footer-logo,
+.footer h3 {
+  color: #f3eee6;
+}
+
+.footer-about p,
+.footer-links a,
+.footer-contact p {
+  color: #b7b2bf;
+}
+
+.footer-links a:hover,
+.footer-contact span {
+  color: #e4b85c;
+}
+
+.footer-logo span {
+  color: #17151a;
+}
+
+.social-links a {
+  border-color: #35343d;
+  background: #1b1b22;
+  color: #e4b85c;
+}
+
+.social-links a:hover {
+  border-color: #514638;
+  background: #24232a;
+}
+
+.footer-bottom {
+  border-top-color: #35343d;
+}
+
+.footer-bottom p {
+  color: #b7b2bf;
+}
